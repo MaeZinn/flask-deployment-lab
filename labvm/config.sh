@@ -10,14 +10,13 @@
 # --- Hoe bereik ik de CML-server (ubuntu-te)? ---
 # In de DevNet-sandbox via de router: Static PAT 10.10.20.180:2222 -> 10.123.0.254:22
 # Zit LABVM rechtstreeks in het LAN: SERVER=10.123.0.254 en SSH_PORT=22
-SERVER="${SERVER:-10.10.20.180}"
-SSH_PORT="${SSH_PORT:-2222}"
+SERVER="${SERVER:-192.168.113.133}"
+SSH_PORT="${SSH_PORT:-22}"
 SSH_USER="${SSH_USER:-cisco}"
 
-# --- Router-1: extern IP en externe poorten (Static PAT) ---
-ROUTER_IP="${ROUTER_IP:-10.10.20.180}"
-EXT_APP_PORT="${EXT_APP_PORT:-50505}"       # extern -> server 5050 (flask_app)
-EXT_LOGIN_PORT="${EXT_LOGIN_PORT:-55555}"   # extern -> server 5555 (flask_app_login)
+ROUTER_IP="${ROUTER_IP:-192.168.113.133}"
+EXT_APP_PORT="${EXT_APP_PORT:-5050}"
+EXT_LOGIN_PORT="${EXT_LOGIN_PORT:-5555}"
 
 # --- Poorten op de server ---
 APP_PORT=5050
